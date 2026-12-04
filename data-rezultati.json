@@ -1,0 +1,95 @@
+{
+  "rezultati": [
+    {
+      "datum": "15.11.2026.",
+      "domacin": "Verko",
+      "gost": "Sloga",
+      "golovi_domacin": 3,
+      "golovi_gost": 3
+    },
+    {
+      "datum": "07.11.2026.",
+      "domacin": "Pocerina",
+      "gost": "Verko",
+      "golovi_domacin": 10,
+      "golovi_gost": 1
+    },
+    {
+      "datum": "01.11.2026.",
+      "domacin": "Verko",
+      "gost": "Trešnjevka",
+      "golovi_domacin": 3,
+      "golovi_gost": 5
+    },
+    {
+      "datum": "25.10.2026.",
+      "domacin": "Polet",
+      "gost": "Verko",
+      "golovi_domacin": 3,
+      "golovi_gost": 1
+    },
+    {
+      "datum": "18.10.2026.",
+      "domacin": "Verko",
+      "gost": "Pričinović",
+      "golovi_domacin": 0,
+      "golovi_gost": 4
+    },
+    {
+      "datum": "11.10.2026.",
+      "domacin": "Vojvoda SS",
+      "gost": "Verko",
+      "golovi_domacin": 6,
+      "golovi_gost": 1
+    },
+    {
+      "datum": "04.10.2026.",
+      "domacin": "Verko",
+      "gost": "Hajduk",
+      "golovi_domacin": 4,
+      "golovi_gost": 2
+    },
+    {
+      "datum": "27.09.2026.",
+      "domacin": "Dobrava",
+      "gost": "Verko",
+      "golovi_domacin": 2,
+      "golovi_gost": 0
+    },
+    {
+      "datum": "19.09.2026.",
+      "domacin": "Miloš Pocerac 2013",
+      "gost": "Verko",
+      "golovi_domacin": 4,
+      "golovi_gost": 0
+    },
+    {
+      "datum": "13.09.2026.",
+      "domacin": "Verko",
+      "gost": "Rankovac",
+      "golovi_domacin": 3,
+      "golovi_gost": 1
+    },
+    {
+      "datum": "06.09.2026.",
+      "domacin": "Jelen",
+      "gost": "Verko",
+      "golovi_domacin": 3,
+      "golovi_gost": 3
+    },
+    {
+      "datum": "30.08.2026.",
+      "domacin": "Verko",
+      "gost": "Mladost",
+      "golovi_domacin": 3,
+      "golovi_gost": 3
+    },
+    {
+      "datum": "23.08.2026.",
+      "domacin": "Korman",
+      "gost": "Verko",
+      "golovi_domacin": 4,
+      "golovi_gost": 1
+    }
+  ]
+}

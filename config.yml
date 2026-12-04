@@ -1,0 +1,156 @@
+# FK Verko: podešavanje panela za uređivanje sajta (Decap CMS)
+# VAŽNO: ispod zameni NALOG/NAZIV-REPOZITORIJUMA svojim podacima sa GitHub-a (vidi UPUTSTVO.txt, korak 4).
+backend:
+  name: github
+  repo: apexwebstudio24-cell/verko-sajt
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+site_url: https://[DOMEN]
+display_url: https://[DOMEN]
+
+collections:
+  - name: sajt
+    label: Sajt FK Verko
+    editor:
+      preview: false
+    files:
+      - name: rezultati
+        label: Rezultati (najnoviji na vrhu)
+        file: data-rezultati.json
+        fields:
+          - label: Rezultati
+            name: rezultati
+            widget: list
+            add_to_top: true
+            summary: "{{fields.datum}}  {{fields.domacin}} {{fields.golovi_domacin}}:{{fields.golovi_gost}} {{fields.gost}}"
+            fields:
+              - { label: "Datum (npr. 22.11.2026.)", name: datum, widget: string, hint: "Napiši ovako: 22.11.2026." }
+              - { label: Domaćin, name: domacin, widget: string, hint: "Naš klub piši samo: Verko" }
+              - { label: Gost, name: gost, widget: string, hint: "Naš klub piši samo: Verko" }
+              - { label: Golovi domaćina, name: golovi_domacin, widget: number, value_type: int, min: 0 }
+              - { label: Golovi gosta, name: golovi_gost, widget: number, value_type: int, min: 0 }
+
+      - name: tabela
+        label: Tabela
+        file: data-tabela.json
+        fields:
+          - { label: Napomena ispod naslova, name: napomena, widget: string, hint: "npr. Međuopštinska liga „Pocerina“ 2026/27, posle 14. kola" }
+          - label: Redovi tabele
+            name: redovi
+            widget: list
+            summary: "{{fields.mesto}}. {{fields.klub}} ({{fields.bodovi}} bod.)"
+            fields:
+              - { label: Mesto, name: mesto, widget: number, value_type: int, min: 1 }
+              - { label: Klub, name: klub, widget: string }
+              - { label: Odigrano, name: odigrano, widget: number, value_type: int, min: 0 }
+              - { label: Pobede, name: pobede, widget: number, value_type: int, min: 0 }
+              - { label: Nerešeno, name: nereseno, widget: number, value_type: int, min: 0 }
+              - { label: Porazi, name: porazi, widget: number, value_type: int, min: 0 }
+              - { label: Dati golovi, name: dati, widget: number, value_type: int, min: 0 }
+              - { label: Primljeni golovi, name: primljeni, widget: number, value_type: int, min: 0 }
+              - { label: Bodovi, name: bodovi, widget: number, value_type: int, min: 0 }
+
+      - name: vesti
+        label: Vesti (prva je velika, sledeće idu sa strane)
+        file: data-vesti.json
+        fields:
+          - label: Vesti
+            name: vesti
+            widget: list
+            add_to_top: true
+            summary: "{{fields.naslov}}"
+            fields:
+              - { label: Naslov, name: naslov, widget: string }
+              - { label: Slika, name: slika, widget: image, required: false }
+              - { label: Opis slike (za slepe i Google), name: opis_slike, widget: string, required: false }
+              - { label: Tekst, name: tekst, widget: text, required: false }
+
+      - name: utakmice
+        label: Naredna utakmica
+        file: data-utakmice.json
+        fields:
+          - { label: Opis poslednje utakmice, name: poslednja_opis, widget: string, hint: "npr. Prvenstvo · Suvo Selo (datum i rezultat se uzimaju iz Rezultata)" }
+          - label: Naredna utakmica
+            name: naredna
+            widget: object
+            fields:
+              - { label: Takmičenje, name: takmicenje, widget: string }
+              - { label: Mesto, name: mesto, widget: string }
+              - { label: Domaćin, name: domacin, widget: string, hint: "npr. FK Verko" }
+              - { label: Gost, name: gost, widget: string }
+              - { label: Termin (veliki tekst u kartici), name: termin, widget: string, hint: "npr. Nedelja, 29.11.2026. u 14:00" }
+              - { label: Kratak termin (traka na vrhu sajta), name: kratak_termin, widget: string, required: false, hint: "npr. nedelja 14:00" }
+
+      - name: igraci
+        label: Igrači
+        file: data-igraci.json
+        fields:
+          - label: Igrači
+            name: igraci
+            widget: list
+            summary: "{{fields.ime}} ({{fields.pozicija}})"
+            fields:
+              - { label: Ime i prezime, name: ime, widget: string }
+              - { label: Pozicija, name: pozicija, widget: string, hint: "npr. Krilo, špic" }
+              - { label: Golovi, name: golovi, widget: number, value_type: int, min: 0, default: 0 }
+              - { label: Fotografija, name: slika, widget: image, required: false }
+
+      - name: transferi
+        label: Transferi
+        file: data-transferi.json
+        fields:
+          - label: Pojačanja
+            name: pojacanja
+            widget: list
+            required: false
+            summary: "{{fields.ime}}"
+            fields:
+              - { label: Ime i prezime, name: ime, widget: string }
+              - { label: Pozicija, name: pozicija, widget: string }
+              - { label: Dolazi iz kluba, name: iz_kluba, widget: string, required: false }
+          - label: Odlasci
+            name: odlasci
+            widget: list
+            required: false
+            summary: "{{fields.ime}}"
+            fields:
+              - { label: Ime i prezime, name: ime, widget: string }
+              - { label: Pozicija, name: pozicija, widget: string }
+              - { label: Odlazi u klub, name: u_klub, widget: string, required: false }
+
+      - name: uprava
+        label: Uprava i stručni štab
+        file: data-uprava.json
+        fields:
+          - label: Uprava
+            name: uprava
+            widget: list
+            summary: "{{fields.ime}} ({{fields.uloga}})"
+            fields:
+              - { label: Ime i prezime, name: ime, widget: string }
+              - { label: Uloga, name: uloga, widget: string }
+
+      - name: galerija
+        label: Galerija (prva slika je velika)
+        file: data-galerija.json
+        fields:
+          - label: Slike
+            name: slike
+            widget: list
+            summary: "{{fields.opis}}"
+            fields:
+              - { label: Slika, name: slika, widget: image }
+              - { label: Opis slike, name: opis, widget: string }
+
+      - name: klub
+        label: Kontakt i podaci kluba
+        file: data-klub.json
+        fields:
+          - { label: Sezona (traka na vrhu), name: sezona, widget: string }
+          - { label: Tekst o treninzima, name: trening, widget: text }
+          - { label: Adresa, name: adresa, widget: string }
+          - { label: Link ka mapi, name: mapa, widget: string }
+          - { label: Link ka Instagramu, name: instagram, widget: string }

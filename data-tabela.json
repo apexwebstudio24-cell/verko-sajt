@@ -1,0 +1,159 @@
+{
+  "napomena": "Međuopštinska liga „Pocerina“ 2026/27, posle 13. kola",
+  "redovi": [
+    {
+      "mesto": 1,
+      "klub": "Polet",
+      "odigrano": 13,
+      "pobede": 11,
+      "nereseno": 0,
+      "porazi": 2,
+      "dati": 40,
+      "primljeni": 16,
+      "bodovi": 33
+    },
+    {
+      "mesto": 2,
+      "klub": "Miloš Pocerac 2013",
+      "odigrano": 13,
+      "pobede": 10,
+      "nereseno": 2,
+      "porazi": 1,
+      "dati": 39,
+      "primljeni": 10,
+      "bodovi": 32
+    },
+    {
+      "mesto": 3,
+      "klub": "Pocerina",
+      "odigrano": 13,
+      "pobede": 10,
+      "nereseno": 1,
+      "porazi": 2,
+      "dati": 45,
+      "primljeni": 24,
+      "bodovi": 31
+    },
+    {
+      "mesto": 4,
+      "klub": "Dobrava",
+      "odigrano": 13,
+      "pobede": 9,
+      "nereseno": 1,
+      "porazi": 3,
+      "dati": 34,
+      "primljeni": 21,
+      "bodovi": 28
+    },
+    {
+      "mesto": 5,
+      "klub": "Pričinović",
+      "odigrano": 13,
+      "pobede": 5,
+      "nereseno": 4,
+      "porazi": 4,
+      "dati": 37,
+      "primljeni": 23,
+      "bodovi": 19
+    },
+    {
+      "mesto": 6,
+      "klub": "Rankovac",
+      "odigrano": 13,
+      "pobede": 6,
+      "nereseno": 1,
+      "porazi": 6,
+      "dati": 24,
+      "primljeni": 25,
+      "bodovi": 19
+    },
+    {
+      "mesto": 7,
+      "klub": "Sloga",
+      "odigrano": 13,
+      "pobede": 6,
+      "nereseno": 1,
+      "porazi": 6,
+      "dati": 27,
+      "primljeni": 27,
+      "bodovi": 19
+    },
+    {
+      "mesto": 8,
+      "klub": "Trešnjevka",
+      "odigrano": 13,
+      "pobede": 6,
+      "nereseno": 1,
+      "porazi": 6,
+      "dati": 37,
+      "primljeni": 29,
+      "bodovi": 19
+    },
+    {
+      "mesto": 9,
+      "klub": "Korman",
+      "odigrano": 13,
+      "pobede": 4,
+      "nereseno": 3,
+      "porazi": 6,
+      "dati": 25,
+      "primljeni": 37,
+      "bodovi": 15
+    },
+    {
+      "mesto": 10,
+      "klub": "Jelen",
+      "odigrano": 13,
+      "pobede": 4,
+      "nereseno": 1,
+      "porazi": 8,
+      "dati": 18,
+      "primljeni": 37,
+      "bodovi": 13
+    },
+    {
+      "mesto": 11,
+      "klub": "Mladost",
+      "odigrano": 13,
+      "pobede": 3,
+      "nereseno": 4,
+      "porazi": 6,
+      "dati": 21,
+      "primljeni": 23,
+      "bodovi": 13
+    },
+    {
+      "mesto": 12,
+      "klub": "Verko",
+      "odigrano": 13,
+      "pobede": 2,
+      "nereseno": 3,
+      "porazi": 8,
+      "dati": 23,
+      "primljeni": 50,
+      "bodovi": 9
+    },
+    {
+      "mesto": 13,
+      "klub": "Vojvoda SS",
+      "odigrano": 13,
+      "pobede": 3,
+      "nereseno": 0,
+      "porazi": 10,
+      "dati": 23,
+      "primljeni": 43,
+      "bodovi": 9
+    },
+    {
+      "mesto": 14,
+      "klub": "Hajduk",
+      "odigrano": 13,
+      "pobede": 1,
+      "nereseno": 0,
+      "porazi": 12,
+      "dati": 19,
+      "primljeni": 47,
+      "bodovi": 2
+    }
+  ]
+}

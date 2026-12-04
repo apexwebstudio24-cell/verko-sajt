@@ -1,0 +1,91 @@
+FK VERKO: POSTAVLJANJE SAJTA I PANELA ZA UREĐIVANJE
+====================================================
+
+Šta je u ovom paketu
+- index.html, favicon fajlovi, og-image.jpg, sitemap.xml, robots.txt: sam sajt.
+- data-*.json : svi podaci koje klub menja (rezultati, tabela, vesti, igrači, transferi...).
+- slika-*.jpg/png : slike sajta.
+- admin.html i config.yml : panel za uređivanje (otvara se na adresi tvoj-sajt/admin).
+
+Ko šta radi
+- Ti jednom postaviš sajt (koraci 1 do 6). Posle toga niko ne dira kod.
+- Klub menja podatke preko panela (korak 8).
+- Svaki urednik ima svoj nalog (GitHub: svoj mejl + svoja šifra). Ti odlučuješ ko ulazi (korak 7).
+
+NAPOMENA: Netlify je ukinuo preporuku za stari način prijave (Git Gateway), pa je ovde
+podešena prijava preko GitHub naloga, koja je podržana. Jedino se razlikuje to što
+urednik mora imati besplatan GitHub nalog.
+
+KORAK 1: GitHub nalog (čuva fajlove sajta)
+  Otvori https://github.com/signup i napravi besplatan nalog (mejl + šifra).
+
+KORAK 2: Novi repozitorijum i otpremanje fajlova
+  a) Otvori https://github.com/new
+  b) Repository name: verko-sajt. Ostavi Public (ili Private, oba rade). Klikni Create repository.
+  c) Na novoj stranici klikni link "uploading an existing file".
+  d) Raspakuj zip (na iPhone-u: Fajlovi, dugi pritisak na zip, Raspakuj). U ovoj verziji nema foldera,
+     svi fajlovi su na jednom mestu. Klikni "choose your files", označi SVE fajlove (28 komada) i otpremi.
+  e) Dole klikni Commit changes.
+  Proveri: u repozitorijumu moraš videti index.html, admin.html, config.yml, fajlove data-*.json i slika-*.
+
+KORAK 3: Netlify (objavljuje sajt na internetu)
+  a) Otvori https://app.netlify.com/signup i prijavi se preko GitHub-a ("Sign up with GitHub").
+  b) Add new site, zatim Import an existing project, zatim GitHub, pa izaberi verko-sajt.
+  c) Ništa ne upisuj u build podešavanja (ostavi prazno). Klikni Deploy.
+  d) Za oko minut dobiješ adresu tipa https://neko-ime.netlify.app. To je tvoj sajt.
+     Adresu možeš promeniti: Site configuration, Change site name.
+
+KORAK 4: (već urađeno) U config.yml je upisan nalog apexwebstudio24-cell/verko-sajt. Preskoči ako nisi menjao naziv.
+  a) Na GitHub-u otvori repozitorijum, zatim fajl config.yml, pa klikni ikonicu olovke (Edit).
+  b) Nađi liniju:  repo: NALOG/NAZIV-REPOZITORIJUMA
+     i zameni je svojim podacima, npr.:  repo: apexwebstudio24-cell/verko-sajt
+     (tvoj GitHub nalog / naziv repozitorijuma, tačno kako piše u adresi repozitorijuma).
+  c) Commit changes.
+
+KORAK 5: Dozvola da se panel prijavljuje preko GitHub-a (jednom)
+  a) Otvori https://github.com/settings/developers, zatim OAuth Apps, zatim New OAuth App.
+     - Application name: FK Verko panel
+     - Homepage URL: adresa tvog sajta sa Netlify-ja (iz koraka 3)
+     - Authorization callback URL: https://api.netlify.com/auth/done
+     Klikni Register application.
+  b) Na sledećoj strani kopiraj Client ID. Klikni Generate a new client secret i kopiraj i njega
+     (secret se vidi samo jednom, nemoj ga nikome slati).
+
+KORAK 6: Upiši to u Netlify
+  a) Na Netlify-ju otvori svoj sajt, zatim Site configuration (ili Project configuration),
+     zatim Access & security (ili Access control), pa OAuth.
+  b) Klikni Install provider, izaberi GitHub, nalepi Client ID i Client secret, Install.
+  (Ako se meniji malo razlikuju, traži reč "OAuth" u podešavanjima sajta.)
+
+KORAK 7: Dodaj urednike (ti odlučuješ ko ulazi)
+  a) Urednik napravi svoj GitHub nalog na https://github.com/signup (svoj mejl i svoja šifra).
+  b) Na GitHub-u u repozitorijumu: Settings, Collaborators, Add people. Upiši njegovo GitHub korisničko ime.
+  c) Urednik prihvati pozivnicu koja stigne na njegov mejl.
+  Da nekome ukineš pristup: isti meni, pa ukloni osobu.
+  Ko nije dodat ovde, ne može da menja ništa.
+
+KORAK 8: Uređivanje sajta
+  a) Otvori https://TVOJ-SAJT.netlify.app/admin i klikni Login with GitHub.
+  b) Izaberi šta menjaš: Rezultati, Tabela, Vesti, Naredna utakmica, Igrači, Transferi...
+  c) Izmeni i klikni Save, pa Publish (ako ponudi). Za oko 1 do 2 minuta promena je na sajtu.
+
+Kako se šta radi
+- Novi rezultat: Rezultati, Add Rezultati (dodaje se na vrh). Datum piši ovako: 22.11.2026.
+  Naš klub uvek piši samo: Verko. "Poslednja utakmica" i boje rezultata (P, N, I) rade same.
+- Tabela: promeni brojeve u redovima i mesto (Mesto). Sajt sam slaže po mestu.
+- Naredna utakmica: upiši gosta, termin i kratak termin (traka na vrhu).
+- Gol igrača: Igrači, izaberi igrača, promeni Golovi.
+- Fotografija igrača: Igrači, izaberi igrača, polje Fotografija, otpremi sliku.
+- Pojačanje ili odlazak: Transferi, dodaj ime, poziciju i klub.
+- Vest: Vesti, dodaj novu. Prva vest je velika, sledeće idu sa strane.
+
+Domen (kad ga budeš imao)
+  Netlify: Domain management, Add a domain. Zatim zameni [DOMEN] (npr. www.fkverko.rs) u fajlovima
+  index.html, sitemap.xml, robots.txt i config.yml (na GitHub-u preko olovke).
+  Posle toga dodaj sajt u Google Search Console (https://search.google.com/search-console)
+  i pošalji sitemap.xml, a link proveri na https://developers.facebook.com/tools/debug
+
+Dobro je znati
+- Svako čuvanje u panelu pravi novu objavu na Netlify-ju. Besplatni plan ima ograničen broj
+  objava mesečno, pa menjaj više stvari odjednom i sačuvaj jednom.
+- Ne menjaj imena polja u fajlovima data-*.json ručno, to radi panel.

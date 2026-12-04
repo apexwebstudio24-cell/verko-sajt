@@ -1,0 +1,24 @@
+{
+  "slike": [
+    {
+      "slika": "/slika-ekipa.jpg",
+      "opis": "Cela ekipa FK Verko sa stručnim štabom pred golom na stadionu u Suvom Selu"
+    },
+    {
+      "slika": "/slika-igraci-trener.jpg",
+      "opis": "Igrači i trener FK Verko u dresovima pred golom"
+    },
+    {
+      "slika": "/slika-igrac-10.jpg",
+      "opis": "Igrač FK Verko sa brojem 10 vodi loptu na terenu u Suvom Selu"
+    },
+    {
+      "slika": "/slika-igrac-17.jpg",
+      "opis": "Igrač FK Verko sa brojem 17 šutira loptu na utakmici"
+    },
+    {
+      "slika": "/slika-duel.jpg",
+      "opis": "Igrači FK Verko u duelu sa protivnikom za loptu"
+    }
+  ]
+}

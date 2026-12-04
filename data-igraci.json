@@ -1,0 +1,119 @@
+{
+  "igraci": [
+    {
+      "ime": "Ognjen Pantelić",
+      "pozicija": "Golman",
+      "golovi": 0
+    },
+    {
+      "ime": "Pavle Jocev",
+      "pozicija": "Golman",
+      "golovi": 0
+    },
+    {
+      "ime": "Nemanja Ilić",
+      "pozicija": "Štoper",
+      "golovi": 0
+    },
+    {
+      "ime": "Marko Nikolić",
+      "pozicija": "Štoper",
+      "golovi": 0
+    },
+    {
+      "ime": "Nikola Čuturilo",
+      "pozicija": "Štoper",
+      "golovi": 1
+    },
+    {
+      "ime": "Slavko Novaković",
+      "pozicija": "Štoper",
+      "golovi": 0
+    },
+    {
+      "ime": "Danijel Stojadinović",
+      "pozicija": "Bek, krilo",
+      "golovi": 1
+    },
+    {
+      "ime": "Darko Nikolić",
+      "pozicija": "Bek",
+      "golovi": 0
+    },
+    {
+      "ime": "Stefan Simić",
+      "pozicija": "Bek",
+      "golovi": 0
+    },
+    {
+      "ime": "Luka Marjanović",
+      "pozicija": "Bek",
+      "golovi": 0
+    },
+    {
+      "ime": "Jovan Moračanin",
+      "pozicija": "Bek",
+      "golovi": 0
+    },
+    {
+      "ime": "Denis Kostić",
+      "pozicija": "Defanzivni vezni",
+      "golovi": 0
+    },
+    {
+      "ime": "Nenad Madžgalj",
+      "pozicija": "Centralni vezni",
+      "golovi": 0
+    },
+    {
+      "ime": "Mirko Simić",
+      "pozicija": "Centralni vezni",
+      "golovi": 0
+    },
+    {
+      "ime": "Lazar Gvozdenović",
+      "pozicija": "Ofanzivni vezni",
+      "golovi": 2
+    },
+    {
+      "ime": "Luka Đorđević",
+      "pozicija": "Ofanzivni vezni",
+      "golovi": 3
+    },
+    {
+      "ime": "Darko Stevanović",
+      "pozicija": "Krilo",
+      "golovi": 5
+    },
+    {
+      "ime": "Milan Petrović",
+      "pozicija": "Krilo",
+      "golovi": 3
+    },
+    {
+      "ime": "Aleksa Kresović",
+      "pozicija": "Krilo",
+      "golovi": 3
+    },
+    {
+      "ime": "Aleksandar Pantelić",
+      "pozicija": "Krilo, špic, ofanzivni vezni",
+      "golovi": 1
+    },
+    {
+      "ime": "Miljan Milisavljević",
+      "pozicija": "Krilo, ofanzivni vezni, špic",
+      "golovi": 0
+    },
+    {
+      "ime": "Nemanja Jovičić",
+      "pozicija": "Špic, ofanzivni vezni",
+      "golovi": 1
+    },
+    {
+      "ime": "Aleksandar Đurđević",
+      "pozicija": "Špic",
+      "golovi": 1
+    }
+  ]
+}
