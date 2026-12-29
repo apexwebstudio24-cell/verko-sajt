@@ -1,16 +1,28 @@
 {
   "vesti": [
     {
-      "naslov": "Istorijski plasman u ligu „Pocerina“",
-      "slika": "/slika-igrac-17.jpg",
-      "opis_slike": "Igrač FK Verko sa brojem 17 šutira loptu na utakmici prvenstva",
-      "tekst": "Klub je prošle godine ostvario istorijski uspeh plasmanom u Međuopštinsku ligu „Pocerina“, gde se i danas takmiči, nastavljajući da gradi svoju fudbalsku priču i ostvaruje nove sportske ciljeve."
+      "naslov": "Jesen završena na 12. mestu, uz 23 data gola",
+      "datum": "29.12.2026.",
+      "slika": "/slika-duel.jpg",
+      "opis_slike": "Milan Petrović u duelu sa protivnikom za loptu",
+      "uvod": "Verko je jesenji deo prvenstva završio sa devet bodova. Osam ih je osvojio u Suvom Selu.",
+      "tekst": "Posle 13 kola Međuopštinske lige „Pocerina“ Verko je 12. na tabeli, sa dve pobede, tri nerešena rezultata i osam poraza. Gol-razlika je 23:50.\n\nSkoro svi bodovi stigli su na domaćem terenu. U Suvom Selu su pali Rankovac (3:1) i Hajduk (4:2), a protiv Mladosti i Sloge bilo je 3:3. Jedini bod u gostima ekipa je osvojila kod Jelena, takođe uz 3:3.\n\n## Ko je davao golove\n\nNajbolji strelac jeseni je Darko Stevanović sa pet golova. Po tri su dali Milan Petrović, Luka Đorđević i Aleksa Kresović, a dva Lazar Gvozdenović. Po jedan gol imaju Aleksandar Pantelić, Danijel Stojadinović, Nemanja Jovičić, Nikola Čuturilo i Aleksandar Đurđević.\n\nSledeći protivnik je [Korman, u Suvom Selu](/utakmice/). Termin još nije poznat."
     },
     {
-      "naslov": "Verko dočekuje Korman u prvenstvu",
-      "slika": "/slika-duel.jpg",
-      "opis_slike": "Igrači FK Verko u duelu sa protivnikom za loptu",
-      "tekst": ""
+      "naslov": "Verko dočekuje Korman u nastavku prvenstva",
+      "datum": "29.12.2026.",
+      "slika": "/slika-igrac-17.jpg",
+      "opis_slike": "Milan Petrović šutira loptu na utakmici",
+      "uvod": "Igra se u Suvom Selu. Datum i vreme još nisu određeni.",
+      "tekst": "Verko nastavlja prvenstvo utakmicom protiv Kormana na svom terenu. Čim stigne raspored, termin će biti objavljen ovde i na strani [Utakmice](/utakmice/).\n\nU prvom kolu, 23. avgusta, Korman je kod kuće pobedio 4:1. Posle jesenjeg dela je deveti na [tabeli](/tabela/) sa 15 bodova, šest više od Verka."
+    },
+    {
+      "naslov": "Istorijski plasman u ligu „Pocerina“",
+      "datum": "",
+      "slika": "/slika-ekipa.jpg",
+      "opis_slike": "Ekipa FK Verko pred golom",
+      "uvod": "",
+      "tekst": "Klub je ostvario istorijski uspeh plasmanom u Međuopštinsku ligu „Pocerina“, gde se i danas takmiči, nastavljajući da gradi svoju fudbalsku priču i ostvaruje nove sportske ciljeve."
     }
   ]
 }

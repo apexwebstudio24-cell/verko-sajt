@@ -1,4 +1,40 @@
+"$schema" = "https://json.schemastore.org/netlify.json"
+
+# Netlify posle svake izmene pokrene build.mjs i objavi folder dist.
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Samo za prijavu u panel, vidi prijava.mjs.
+[functions]
+  directory = "funkcije"
+
+[[redirects]]
+  from = "/admin.html"
+  to = "/admin/"
+  status = 301
+
+# Ovi fajlovi u imenu nose otisak sadržaja: kad se sadržaj promeni, promeni se i ime.
 [[headers]]
-  for = "/data-*"
+  for = "/slike/*"
   [headers.values]
-    Cache-Control = "no-cache"
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/fontovi/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/kod/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
