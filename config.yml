@@ -1,4 +1,4 @@
-# FK Verko: šta sve klub može da menja u panelu (adresa panela: verko-sajt.netlify.app/admin/).
+# FK Verko: šta sve klub može da menja u panelu (adresa panela: fkverko.netlify.app/admin/).
 # Posle svakog čuvanja panel upiše izmenu na GitHub, a Netlify sam napravi nov sajt.
 
 backend:
@@ -12,8 +12,8 @@ backend:
     deleteMedia: "Panel: obrisana slika {{path}}"
 
 locale: sr_Latn
-site_url: https://verko-sajt.netlify.app
-display_url: https://verko-sajt.netlify.app
+site_url: https://fkverko.netlify.app
+display_url: https://fkverko.netlify.app
 logo:
   src: /favicon-192.png
 show_preview_links: false
@@ -238,3 +238,4 @@ collections:
           - { label: Link ka Instagramu, name: instagram, widget: string, required: false }
           - { label: Telefon kluba, name: telefon, widget: string, required: false }
           - { label: Mejl kluba, name: mejl, widget: string, required: false }
+          - { label: Kod za Google, name: google, widget: string, required: false, hint: "Kod kojim Google proverava čiji je sajt. Ne diraj ako već radi." }

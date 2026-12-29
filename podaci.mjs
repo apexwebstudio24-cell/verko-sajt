@@ -131,6 +131,7 @@ export function ucitaj(koren) {
       sezona: cist(klub.sezona), osnovan: broj(klub.osnovan) ?? 2014, stadion: cist(klub.stadion), boje: cist(klub.boje),
       trening: cist(klub.trening), adresa: cist(klub.adresa), mapa: cist(klub.mapa), instagram: cist(klub.instagram),
       telefon: cist(klub.telefon), mejl: cist(klub.mejl), oKlubu: cist(klub.o_klubu),
+      google: (/content=["']([\w-]+)/.exec(cist(klub.google)) ?? /^([\w-]+)$/.exec(cist(klub.google)))?.[1] ?? '',
     },
     igraci, strelci, rezultati, raspored,
     tabela, tabelaNapomena: cist(t.napomena), vesti,

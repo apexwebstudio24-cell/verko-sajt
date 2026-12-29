@@ -150,7 +150,7 @@ export function strana(s, { put, naslov, opis, telo, slikaOG = '/og-image.jpg', 
 <title>${esc(naslov)}</title>${s.pregled && put === '/' ? '\n<meta name="claude:search" content="Pregled sajta fudbalskog kluba FK Verko iz Suvog Sela pre objavljivanja. Ima početnu stranu, klub, ekipu sa profilima igrača, utakmice, tabelu, vesti, galeriju i kontakt. Velike fotografije u plavoj boji grba, na kojima su samo igrači Verka u punoj boji.">' : ''}
 <meta name="description" content="${esc(opis)}">
 ${indeks && !s.pregled ? `<link rel="canonical" href="${esc(s.adresa + put)}">` : '<meta name="robots" content="noindex">'}
-<meta name="theme-color" content="#020d33">
+${klub.google && put === '/' && !s.pregled ? `<meta name="google-site-verification" content="${esc(klub.google)}">\n` : ''}<meta name="theme-color" content="#020d33">
 <link rel="icon" href="${s.f('favicon.ico')}" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="${s.f('favicon-32.png')}">
 <link rel="apple-touch-icon" href="${s.f('favicon-180.png')}">

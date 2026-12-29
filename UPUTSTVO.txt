@@ -1,8 +1,8 @@
 FK VERKO: UPUTSTVO ZA SAJT
 ==========================
 
-Sajt:   https://verko-sajt.netlify.app
-Panel:  https://verko-sajt.netlify.app/admin/
+Sajt:   https://fkverko.netlify.app
+Panel:  https://fkverko.netlify.app/admin/
 Kod:    https://github.com/apexwebstudio24-cell/verko-sajt
 
 
@@ -32,9 +32,9 @@ Dalje izaberi JEDAN od dva puta.
 
 PUT A, može i sa telefona:
  1. U istoj aplikaciji, polje "Authorization callback URL" promeni u:
-      https://verko-sajt.netlify.app/oauth/callback
+      https://fkverko.netlify.app/oauth/callback
     pa "Update application".
- 2. Netlify, projekat verko-sajt, Project configuration, Environment variables.
+ 2. Netlify, projekat fkverko, Project configuration, Environment variables.
     Dodaj dve promenljive:
       GITHUB_CLIENT_ID       (Client ID iz GitHub aplikacije)
       GITHUB_CLIENT_SECRET   (nov tajni ključ)
@@ -43,7 +43,7 @@ PUT A, može i sa telefona:
 
 PUT B, na računaru:
  1. "Authorization callback URL" ostaje: https://api.netlify.com/auth/done
- 2. Netlify, projekat verko-sajt, Project configuration, Access & security, OAuth,
+ 2. Netlify, projekat fkverko, Project configuration, Access & security, OAuth,
     "Install provider", GitHub, upiši Client ID i nov tajni ključ.
 
 Novi urednik: napravi nalog na https://github.com/signup, a ti ga dodaš na
@@ -78,7 +78,7 @@ samo ako se oni slažu.
 
 4. DOMEN (kad ga kupiš)
 -----------------------
-Netlify, projekat verko-sajt, Domain management, "Add a domain". Sve adrese na sajtu se
+Netlify, projekat fkverko, Domain management, "Add a domain". Sve adrese na sajtu se
 same promene posle sledeće objave. Ako koristiš prijavu PUT A, promeni i adresu u polju
 "Authorization callback URL" na https://TVOJ-DOMEN/oauth/callback
 Zatim dodaj sajt na https://search.google.com/search-console i pošalji sitemap.xml.

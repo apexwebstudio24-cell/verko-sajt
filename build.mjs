@@ -18,7 +18,7 @@ const KOREN = path.dirname(fileURLToPath(import.meta.url));
 const PREGLED = process.argv.includes('--pregled');
 const NETLIFY = process.env.NETLIFY === 'true' && !PREGLED;
 const IZLAZ = path.join(KOREN, PREGLED ? 'pregled' : 'dist');
-const ADRESA = (process.env.URL || 'https://verko-sajt.netlify.app').replace(/^http:/, 'https:').replace(/\/+$/, '');
+const ADRESA = (process.env.URL || 'https://fkverko.netlify.app').replace(/^http:/, 'https:').replace(/\/+$/, '');
 
 const izvor = (f) => path.join(KOREN, f);
 const fajlovi = fs.readdirSync(KOREN);
@@ -165,7 +165,7 @@ upisi('site.webmanifest', JSON.stringify({
 if (!PREGLED) {
   kopiraj('admin.html', 'admin/index.html');
   kopiraj('panel.js', 'admin/panel.js');
-  let panel = fs.readFileSync(izvor('config.yml'), 'utf8').replace(/https:\/\/verko-sajt\.netlify\.app/g, ADRESA);
+  let panel = fs.readFileSync(izvor('config.yml'), 'utf8').replace(/https:\/\/fkverko\.netlify\.app/g, ADRESA);
   if (process.env.GITHUB_CLIENT_ID && process.env.GITHUB_CLIENT_SECRET) { // prijava preko prijava.mjs, umesto one ugrađene u Netlify
     panel = panel.replace(/^( {2}branch: .*)$/m, `$1\n  base_url: ${ADRESA}\n  auth_endpoint: oauth/auth`);
     fs.mkdirSync(izvor('funkcije'));
