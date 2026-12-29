@@ -238,4 +238,4 @@ collections:
           - { label: Link ka Instagramu, name: instagram, widget: string, required: false }
           - { label: Telefon kluba, name: telefon, widget: string, required: false }
           - { label: Mejl kluba, name: mejl, widget: string, required: false }
-          - { label: Kod za Google, name: google, widget: string, required: false, hint: "Kod kojim Google proverava čiji je sajt. Ne diraj ako već radi." }
+          - { label: Kod za Google, name: google, widget: string, required: false, hint: "Kod ili ime datoteke kojom Google proverava čiji je sajt. Ne diraj ako već radi." }

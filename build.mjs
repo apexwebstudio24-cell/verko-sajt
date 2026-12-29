@@ -162,6 +162,10 @@ upisi('site.webmanifest', JSON.stringify({
   icons: [192, 512].map((n) => ({ src: `favicon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png' })),
 }, null, 2));
 
+// Google potvrda preko datoteke: u panelu piše samo njeno ime, google….html
+const googleDatoteka = /^google[0-9a-f]{8,}\.html$/.test(podaci.klub.googleDatoteka) ? podaci.klub.googleDatoteka : '';
+if (googleDatoteka && !PREGLED) upisi(googleDatoteka, `google-site-verification: ${googleDatoteka}`);
+
 if (!PREGLED) {
   kopiraj('admin.html', 'admin/index.html');
   kopiraj('panel.js', 'admin/panel.js');
